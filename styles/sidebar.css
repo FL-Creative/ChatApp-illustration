@@ -1,0 +1,13 @@
+.sidebar {
+  flex-shrink: 0;
+ width: 290px;
+ max-height: 550px;
+  margin-left: -70px;
+
+  background-color: hsl(276, 55%, 52%);
+  color: white; /* for contrast with purple background */
+
+  border-bottom-left-radius: 300px;
+  border-bottom-right-radius: 300px;
+  /* z-index: 0; */
+}

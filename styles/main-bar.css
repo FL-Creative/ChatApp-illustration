@@ -1,0 +1,160 @@
+.main-bar{
+  width:270px;
+  height:419px;
+  background-color: hsl(260, 6%, 91%);
+  margin:  0 14px 14px;
+  padding-top: 10px;
+  border-bottom-left-radius:15px;
+  border-bottom-right-radius: 15px;
+}
+
+.massage-div {
+   margin:10px 10px 10px 10px ;
+   width: 125px;
+   height: 30px;
+   background-color: rgb(216, 213, 213);
+   border-radius: 10px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding-left: 10px;
+}
+
+.massage-div p{
+  color: hsl(276, 55%, 52%);
+  /* font-size: 12px; */
+}
+
+.dog-icons{
+  margin-left: 120px;
+  margin-top: 10px;
+}
+
+.dog-icons img{
+  width:40px;
+  border-radius: 10px;
+  margin-right: 5px;
+}
+
+
+.massage-reply-div{
+   width: 125px;
+   height: 30px;
+   background-color: white;
+   border-radius: 10px;
+   display: flex;
+   align-items: center;
+   margin-top: 10px;
+   margin-left: 130px;
+   padding-left: 10px;
+   color:  hsl(270, 7%, 64%);
+}
+
+.massage-reply-div2{
+   width: 90px;
+   height: 30px;
+   background-color: white;
+   border-radius: 10px;
+   display: flex;
+   align-items: center;
+   margin-top: 10px;
+   margin-left: 165px;
+   margin-bottom: 10px;
+   padding-left: 10px;
+   color:  hsl(270, 7%, 64%);
+}
+
+.massage-div2 {
+   margin:0 10px 10px 10px ;
+   width: 130px;
+   height: 40px;
+   background-color: rgb(216, 213, 213);
+   border-radius: 10px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding-left: 10px;
+  color: hsl(276, 55%, 52%);
+
+
+}
+
+.price-div{
+    background: linear-gradient(90deg,
+    hsl(293, 100%, 63%),
+    hsl(264, 100%, 61%)
+  );
+  height: 40px;
+  width:160px;
+  margin:10px 0 10px 10px ;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 5px;
+  font-size: 10px;
+}
+
+.circle{
+   background: linear-gradient(
+    hsl(293, 100%, 63%),
+    hsl(264, 100%, 61%)
+  );
+  width:20px;
+  height: 20px;
+  margin: 0 10px 0 0;
+  border-radius: 100%;
+  border: 1px solid white;
+}
+
+.price1{
+  margin-left: 35px;
+  font-weight: bold;
+  font-size: 14px;
+  color: white;
+}
+
+.price2{
+  margin-left: 45px;
+  font-weight: bold;
+  font-size: 14px;
+  color:white;
+}
+
+.input{
+  width:220px;
+  margin-left: 10px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  color: hsl(206, 6%, 79%);
+}
+
+.input-div{
+  display: flex;
+  flex-direction: row;
+}
+
+.submit-btn{
+  width:30px;
+  height:30px;
+  background-color: rgb(51, 48, 48);
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: -10px;
+}
+
+.submit-btn span{
+  width:8px;
+  height: 8px;
+  display: block;
+  border-left: 4px solid white;
+  border-top: 4px solid white;
+  transform: rotate(130deg);
+  margin-right: 2px;
+}
+
